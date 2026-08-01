@@ -1,0 +1,10 @@
+/*
+.rodape-data {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--fonte-titulo);
+    font-size: 12px;
+    text-transform: uppercase;
+    border-bottom: 1px solid var (--cor-texto);
+    padding-bottom: 6px;
+}

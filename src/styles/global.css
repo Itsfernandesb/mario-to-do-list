@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("../assets/images/fundoTela.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: var(--cor-texto);
+    font-family: var(--fonte-resumo);
+    line-height: 1.6;
+    background-position: 40% center;
+}
+
+.conteiner{
+    width: min(90%, 1300px);
+    margin: 0 auto;
+
+}
+
+
+button {
+    background: var(--cor-primaria);
+    color: white;
+}
+
+.cartao {
+    background: var(--cor-card);
+    border: 3px solid var(--cor-borda);
+}
+
+button:hover {
+    background: var(--cor-destaque);
+}

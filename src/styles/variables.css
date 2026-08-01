@@ -1,0 +1,14 @@
+:root {
+    --cor-texto: #2C3742;
+    --cor-titulo: #F7D046;
+    --cor-primaria: #43A047;
+    --cor-fundo: #76B6E6;
+    --cor-destaque: #D63C33;
+    --cor-suave: #EAF6FF;
+    --cor-card: rgba(255, 255, 255, 0.88);
+    --cor-borda: #2E7D32;
+
+    /* Fontes */
+    --fonte-titulo: "Tiny5", sans-serif;
+    --fonte-resumo: "Pixelify Sans", sans-serif;
+}
