@@ -9,9 +9,10 @@ function Header(){
 
             <nav className="cabecalho-menu">
                 <a href="">Dia-a-dia</a>
+                <a href="">Semanal</a>
                 <a href="">Mensal</a>
+                <a href="">Semestral</a>
                 <a href="">Anual</a>
-                <a href="">Longo prazo</a>
             </nav>
         </header>
     )

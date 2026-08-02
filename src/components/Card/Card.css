@@ -1,0 +1,86 @@
+.card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 16px 20px;
+    margin-bottom: 12px;
+
+    border-radius: 12px;
+    border: 2px solid var(--cor-borda);
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+    transition: transform .2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.card__info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.card__tarefa {
+    font-family: var(--fonte-resumo);
+    font-size: 18px;
+    color: var(--cor-texto);
+}
+
+.card__tarefa.concluida {
+    text-decoration: line-through;
+    opacity: .6;
+}
+
+.card__categoria {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 120px;
+
+    padding: 8px 14px;
+
+    border-radius: 999px;
+
+    font-family: var(--fonte-titulo);
+    font-size: 13px;
+    font-weight: bold;
+
+    border: 2px solid rgba(255,255,255,.4);
+
+    box-shadow: 0 2px 8px rgba(0,0,0,.15);
+}
+
+.card__categoria:hover{
+    transform: translateY(-2px);
+}
+
+.dia-a-dia {
+    background: var(--cor-primaria);
+    color: white;
+}
+
+.semanal {
+    background: var(--cor-fundo);
+    color: white;
+}
+
+.mensal {
+    background: var(--cor-titulo);
+    color: white;
+}
+
+.semestral {
+    background: var(--cor-tijolo) ;
+    color: white;
+}
+
+.anual {
+    background: var(--cor-destaque);
+    color: white;
+}
