@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import Header from './components/Header/Header'
 import Card from './components/Card/Card'
+import Footer from './components/Footer/Footer'
 import { tarefas } from './data/tarefas'
 
 function App() {
@@ -25,6 +26,8 @@ function App() {
 
         </div>
       </main>
+
+      <Footer />
     </>
   );
 }
