@@ -11,3 +11,7 @@ Este projeto é uma aplicação de lista de tarefas inspirada no universo de **S
 - HTML5
 - CSS3
 - Vite
+
+  ## 🚀 Projeto online
+
+🔗 [Acesse o Mario To Do List] (https://mario-to-do-list.vercel.app/)
